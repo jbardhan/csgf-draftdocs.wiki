@@ -1,10 +1,13 @@
 # Bylaws of the CSGF Alumni Association
 
-1 **Name.** The name of the organization shall be the Computational Science Graduate Fellowship (CSGF) Alumni Association.
+## 1. Name.
+The name of the organization shall be the Computational Science Graduate Fellowship (CSGF) Alumni Association.
 
-2 **Purpose.** The purpose of the association shall be to join former CSGF fellows together in organized efforts to benefit members of the association and current CSGF fellows, as well as to advocate for the CSGF program and for computational science generally.
+## 2. Purpose.
+The purpose of the association shall be to join former CSGF fellows together in organized efforts to benefit members of the association and current CSGF fellows, as well as to advocate for the CSGF program and for computational science generally.
 
-3 **Officers.**  The Association will be governed by a board of directors, which will consist of seven members, including a president, secretary, and treasurer.
+## 3. Officers.
+The Association will be governed by a board of directors, which will consist of seven members, including a president, secretary, and treasurer.
 
     * Each board member will be elected to a three-year term.  The term may be extended until a successor is elected.  Board members may serve terms in succession.  Terms will be staggered so that two or three board members are elected each calendar year.  It is the responsibility of the current board to solicit members of the organization to stand for election to the board and to hold elections before the terms of current board members expire.
     3.2 Unexpected vacancies in the board shall be filled by appointment for the balance of the vacant term. The board will make the appointment.
