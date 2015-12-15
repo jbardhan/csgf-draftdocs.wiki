@@ -26,11 +26,11 @@ If required by the Board, the Treasurer shall give a bond, at the expense of the
 
 7 **Amendments.**  These bylaws may be amended by a two thirds vote (of votes cast) by the voting members. Association members must be given at least one month to review proposed amendments before a vote is held.
 
-8 **Initial Organization.** Prior to the registration of members, collection of dues,  and subsequent election of a board, an interim board of seven volunteers will represent the organization.
-The interim board will orchestrate the incorporation of the organization as a tax-exempt entity.
-The interim board will solicit candidates for the board and will organize the first election of board members.
-Interim board members will serve only until the elected board is installed.
-Interim board members will be eligible to run as candidates for elected positions on the board.  
+## 8 Initial Organization. Prior to the registration of members, collection of dues,  and subsequent election of a board, an interim board of seven volunteers will represent the organization.
+1 The interim board will orchestrate the incorporation of the organization as a tax-exempt entity.
+2 The interim board will solicit candidates for the board and will organize the first election of board members.
+3 Interim board members will serve only until the elected board is installed.
+4 Interim board members will be eligible to run as candidates for elected positions on the board.  
 
 
 
