@@ -35,7 +35,7 @@ Members are strongly encouraged to pay annual dues.  Only members who have paid 
 
 ## 7. Amendments
 
-These bylaws may be amended by a two thirds vote (of votes cast) by the voting members. Association members must be given at least one month to review proposed amendments before a vote is held.
+These bylaws may be amended by a two-thirds vote (of votes cast) by the voting members. Association members must be given at least one month to review proposed amendments before a vote is held.
 
 ## 8. Initial Organization
 
