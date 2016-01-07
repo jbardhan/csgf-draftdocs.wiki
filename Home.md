@@ -6,7 +6,7 @@ The name of the organization shall be the Computational Science Graduate Fellows
 
 ## 2. Purpose
 
-The purpose of the Association shall be to join former CSGF fellows together in organized efforts to benefit members of the Association and current CSGF fellows, as well as to advocate for the CSGF program and for computational science generally.
+The purpose of the Association shall be to join former CSGF fellows together in organized efforts to benefit members of the Association and current CSGF fellows; to advocate for the CSGF program; and to advocate for computational science and the computational science community.
 
 ## 3. Membership  
 
