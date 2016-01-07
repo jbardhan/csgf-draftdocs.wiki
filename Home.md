@@ -10,7 +10,11 @@ The purpose of the Association shall be to join former CSGF fellows together in 
 
 ## 3. Membership  
 
-Membership in the Association is open to anyone who previously received funding through the CSGF program and is not a current Fellow.  Members who have paid dues to the Association during the current calendar year are termed "voting members" and are eligible to vote in election of the board.
+### 3.1. Eligibility
+Membership in the Association is open to anyone who previously received funding through the CSGF program and is not a current Fellow.
+
+### 3.2. Voting members
+Members who have paid dues to the Association during the current calendar year are termed "voting members" and are eligible to vote in election of the board.
 
 ## 4. Dues
 
