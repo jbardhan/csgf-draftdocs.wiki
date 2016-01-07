@@ -18,7 +18,10 @@ Members who have paid dues to the Association during the current calendar year a
 
 ## 4. Dues
 
-Members are strongly encouraged to pay annual dues.  Only voting members will vote in election of the board.  These funds, and any other funds collected by the Association, will be kept in an account operated by the board.  A record of all income and expenditures will be maintained by the treasurer and made available to all members.
+1. Members are strongly encouraged to pay annual dues.  
+2. The amount of the annual dues and the due date will be communicated to all members not less than 60 days before the due date. 
+3. Each member who pays the annual dues by the due date shall be eligible to vote in board elections and hold a board position.
+4. The funds collected from payment of annual dues, and any other funds collected by the Association, will be kept in an account operated by the board.  A record of all income and expenditures will be maintained by the treasurer and made available to all members.
 
 ## 5. Board of Directors and Officers
 
