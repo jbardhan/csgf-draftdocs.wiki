@@ -2,11 +2,11 @@
 
 ## 1. Name
 
-The name of the organization shall be the Computational Science Graduate Fellowship (CSGF) Alumni Association.
+The name of the organization shall be the Computational Science Graduate Fellowship (CSGF) Alumni Association (hereafter referred to as "Association").
 
 ## 2. Purpose
 
-The purpose of the association shall be to join former CSGF fellows together in organized efforts to benefit members of the association and current CSGF fellows, as well as to advocate for the CSGF program and for computational science generally.
+The purpose of the Association shall be to join former CSGF fellows together in organized efforts to benefit members of the association and current CSGF fellows, as well as to advocate for the CSGF program and for computational science generally.
 
 ## 3. Officers
 
@@ -17,9 +17,9 @@ The Association will be governed by a board of directors, which will consist of 
 3. Only voting members of the association are eligible to serve on the board.  
 4. Election of board members will occur by a plurality of votes cast by voting members of the association.
 5. The initial board will consist of volunteers. Each volunteer’s term will end when a successor is elected and installed.
-6. The President shall be the principal executive of the Corporation responsible for carrying out the directions and resolutions of the Board. The President shall preside at all meetings of the Board and Executive Committee.  Upon resolution of the Board, and not otherwise, the President may sign with the Secretary, Treasurer, or any other proper Officer authorized by the Board any deeds, mortgages, bonds, contracts, or other instruments (including acceptances of donations, conveyances, or contributions), except in cases where the signing and executing thereof is expressly delegated by these bylaws to some other Officer or agent of the Corporation, or is required by law to be otherwise signed and executed.  The President shall in general perform all duties incident to the office of President and such other duties as may be assigned by the Board from time to time.
+6. The President shall be the principal executive of the Association responsible for carrying out the directions and resolutions of the Board. The President shall preside at all meetings of the Board and Executive Committee.  Upon resolution of the Board, and not otherwise, the President may sign with the Secretary, Treasurer, or any other proper Officer authorized by the Board any deeds, mortgages, bonds, contracts, or other instruments (including acceptances of donations, conveyances, or contributions), except in cases where the signing and executing thereof is expressly delegated by these bylaws to some other Officer or agent of the Association, or is required by law to be otherwise signed and executed.  The President shall in general perform all duties incident to the office of President and such other duties as may be assigned by the Board from time to time.
 7. The Secretary shall: (a) keep the minutes of the meetings of the Board; (b) see that all notices are duly given in accordance with the provisions of these bylaws or as required by law; and (c) in general perform all duties incident to the office of Secretary and such other duties as may be assigned by the President or the Board from time to time. 
-8. If required by the Board, the Treasurer shall give a bond, at the expense of the Corporation, for faithful discharge of his or her duties in such sum and with such sureties as determined by the Board.  The Treasurer shall: (a) have custody of and be responsible for all funds and securities of the Corporation; (b) receive contributions to the Corporation and receive and give receipts for moneys due and payable to the Corporation from any source whatsoever, and deposit all such moneys in the name of the Corporation into such banks, credit unions, trust companies, or depositors as selected by the Board in accordance with the provisions of these bylaws;  and (c) in general perform all duties incident to the office of Treasurer and such other duties as may be assigned by the President or the Board from time to time.
+8. If required by the Board, the Treasurer shall give a bond, at the expense of the Association, for faithful discharge of his or her duties in such sum and with such sureties as determined by the Board.  The Treasurer shall: (a) have custody of and be responsible for all funds and securities of the Association; (b) receive contributions to the Association and receive and give receipts for moneys due and payable to the Association from any source whatsoever, and deposit all such moneys in the name of the Association into such banks, credit unions, trust companies, or depositors as selected by the Board in accordance with the provisions of these bylaws;  and (c) in general perform all duties incident to the office of Treasurer and such other duties as may be assigned by the President or the Board from time to time.
 
 ## 4. Meetings
 
