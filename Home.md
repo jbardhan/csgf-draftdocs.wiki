@@ -42,7 +42,7 @@ At the first meeting following each general annual election of board members, of
 
 ## 4. Meetings
 
-The board will meet at least twice each year, face-to-face or by teleconference.  When possible, a face-to-face meeting will be organized to coincide with the annual CSGF Fellows’ meeting.  At least 4 members of the board must be present to make binding decisions.  Minutes of board meetings will be kept by the secretary and made available to all Association members.  The meeting will include an open portion for all Association members, and a closed portion including only board members.
+The board will meet at least twice each year, face-to-face or by teleconference.  When possible, a face-to-face meeting will be organized to coincide with the annual CSGF Fellows’ meeting.  At least 4 members of the board must be present to make binding decisions.  Minutes of board meetings will be kept by the secretary and made available to all Association members.  The meeting will include an open portion for all Association members, and a closed portion including only board members.  The rules contained in the current edition of Robert's Rules of Order Newly Revised shall govern the Association in all cases to which they are applicable and in which they are not inconsistent with these bylaws and any special rules of order this organization may adopt
 
 ## 7. Amendments
 
