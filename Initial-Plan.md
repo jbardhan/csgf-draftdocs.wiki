@@ -6,13 +6,13 @@ Prior to the registration of members, collection of dues,  and subsequent electi
 
 2. At the first meeting of the interim board, the board will offer vote on the following resolutions, which must pass by majority vote:
 
-* a resolution to orchestrate the incorporation of the organization as a tax-exempt entity.
+   * a resolution to orchestrate the incorporation of the organization as a tax-exempt entity.
 
-* a resolution authorizing the chair to appoint a committee to draft bylaws (the "bylaws committee"), and where necessary consult an attorney for incorporation.
+   * a resolution authorizing the chair to appoint a committee to draft bylaws (the "bylaws committee"), and where necessary consult an attorney for incorporation.
 
-* a resolution fixing the time and place of the next meeting, at which the report of the bylaws committee is to be presented.  If fixing a time and place is impractical, the interim board must pass a resolution to adjourn to meet at the call of the chair.
+   * a resolution fixing the time and place of the next meeting, at which the report of the bylaws committee is to be presented.  If fixing a time and place is impractical, the interim board must pass a resolution to adjourn to meet at the call of the chair.
 
-* a resolution authorizing the committee to provide reproduced copies of the draft bylaws to all attendees of the next meeting.
+   * a resolution authorizing the committee to provide reproduced copies of the draft bylaws to all attendees of the next meeting.
 
 3. At the first Association meeting, the interim board will solicit candidates for the board and will organize the first election of board members.
 
