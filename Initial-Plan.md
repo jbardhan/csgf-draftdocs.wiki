@@ -14,7 +14,6 @@ Prior to the registration of members, collection of dues,  and subsequent electi
 
 * a resolution authorizing the committee to provide reproduced copies of the draft bylaws to all attendees of the next meeting.
 
-
 3. At the first Association meeting, the interim board will solicit candidates for the board and will organize the first election of board members.
 
 4. Interim board members will serve only until the elected board is installed.
