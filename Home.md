@@ -18,7 +18,7 @@ Membership in the Association is open to anyone who previously received funding 
 Membership will be granted to eligible individuals who complete a membership application.
 
 ### 3.3. Voting members
-Members who have paid dues to the Association during the current calendar year are termed "voting members" and are eligible to vote in election of the board.
+Members who have paid dues to the Association on time (see Section 4) are termed "voting members" and are eligible to vote in election of the board.
 
 ## 4. Dues
 
